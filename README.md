@@ -1,8 +1,8 @@
-# nofice — Cybersecurity Automation & Intelligence Tool
+# k2s — Cybersecurity Automation & Intelligence Tool
 
 ## Overview
 
-nofice is an open-source cybersecurity laboratory tool designed for:
+k2s is an open-source cybersecurity laboratory tool designed for:
 
 * Ethical security testing
 * OSINT research
@@ -12,7 +12,7 @@ nofice is an open-source cybersecurity laboratory tool designed for:
 
 Use only on systems you own or have explicit permission to test.
 
-**Author:** K2s
+**Author:** k2s
 **Version:** 1.0 Beta
 
 ---
@@ -33,9 +33,9 @@ The tool must never be used for:
 
 ---
 
-## Built-in Intelligence — Beluga Assistant
+## Built-in Intelligence — k2s Assistant
 
-Beluga includes an embedded AI helper that can:
+k2s includes an embedded AI helper that can:
 
 * Explain menu options
 * Provide Python snippets
@@ -95,7 +95,7 @@ Start interactions with:
 
 ```bash
 git clone https://github.com/nofice-Fr/nofice-tools
-cd nofice
+cd nofice-tools
 ```
 
 ### Create Virtual Environment (Recommended)
@@ -122,10 +122,10 @@ pip install -r requirements.txt
 
 ---
 
-## Launch Beluga
+## Launch k2s
 
 ```bash
-python nofice.py
+python main.py
 ```
 
 ---
@@ -181,7 +181,7 @@ Tool categories:
 
 ## Security & Legal Disclaimer
 
-Beluga is designed for education.
+k2s is designed for education.
 
 You must:
 
@@ -212,12 +212,13 @@ If misuse is detected, the tool should refuse execution.
 3. Follow ethical security guidelines
 4. Submit Pull Request
 
+GitHub: [https://github.com/nofice-Fr/nofice-tools](https://github.com/nofice-Fr/nofice-tools)
 
 ---
 
 ## Author
 
-Maintained by **K2S**
+Maintained by **k2s**
 
 Cybersecurity education through responsible automation.
 
@@ -225,26 +226,17 @@ Cybersecurity education through responsible automation.
 
 ## License
 
-Open-source (check repository for exact license).
+Open-source — GNU General Public License v3 (see `LICENSE`).
 
 ---
 
 ## Responsible Use
 
-Nofice is a cybersecurity learning laboratory.
+k2s is a cybersecurity learning laboratory.
 
 Developers are not responsible for misuse of the tool.
 
 ---
-
-If you want, I can also generate a:
-
-* Premium hacker aesthetic README (GitHub trending style)
-* Professional cybersecurity research tool README (very serious enterprise look)
-* Viral open-source project README optimization (for stars and visibility)
-* Full documentation of the 120 Beluga options
-
-Just ask.
 
 # ⚠️ EDUCATIONAL ONLY
 
@@ -252,4 +244,6 @@ Just ask.
 
 Unauthorized use, illegal scanning, harassment automation, or exploitation of systems without explicit permission is strictly forbidden.
 
-Use Beluga only on environments you own or have written authorization to test.
+Use k2s only on environments you own or have written authorization to test.
+
+The developers are not responsible for misuse of this software.
